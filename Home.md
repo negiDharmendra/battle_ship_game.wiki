@@ -1,0 +1,78 @@
+
+<html>
+
+<head>
+    <title>Battleship</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">BATTLESHIP GAME</div>
+        <div class="mainContent">
+            <div class="help_menu">
+                <div class="contentName">
+                    Help Section
+                </div>
+                <p>
+                    It is a two player game and can be played on two different computers. Each player has five ships and two grids, first ocean grid where he can place his ships and the second one is target grid where he can call out a shoot to hit opponent's ship. Each ship has fixed size and to sunk that ship player has to attack  that ship as many time as the size of that ship. Who will destroy all of his opponent ship will be the winner of the game. List of ships involved in this game.
+                    <table>
+                        <tr>
+                            <td>Name</td>
+                            <td>Size</td>
+                        </tr>
+                        <tr>
+                            <td>Battleship</td>
+                            <td>4</td>
+                        </tr>
+                        <tr>
+                            <td>Cruiser</td>
+                            <td>3</td>
+                        </tr>
+                        <tr>
+                            <td>Carrier</td>
+                            <td>5</td>
+                        </tr>
+                        <tr>
+                            <td>Destroyer</td>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <td>Submarine</td>
+                            <td>3</td>
+                        </tr>
+                    </table>
+                </p>
+                <h2>Please go through the following instructions if you are playing this game for the first time.</h2>
+                </br>
+                <ol>
+                    <li>For placing a ship, you have to click on any box within the ocean grid.</li>
+                    </br>
+                    <li>You can place the ships horizontally or vertically.</li>
+                    </br>
+                    <li>The positions where ships are placed will be in green color.</li>
+                    </br>
+                    <li>You have to say ready as soon as you have deployed all the ships.Ready button will appear after deployment of all ships.</li>
+                    </br>
+                    <li>After saying ready, you will get the target grid.</li>
+                    </br>
+                    <li>You have to wait until your opponent is not ready.</li>
+                    </br>
+                    <li>Turn message will be displayed on the screen. According to that, you can shoot on target grid.</li>
+                    </br>
+                    <li>If you locate the opponent's ship correctly, then it will be a hit otherwise, it will be a miss. Hit and miss will be represented in red and green respectively.</li>
+                    </br>
+                    <li>Each player will get alternative turns.</li>
+                    </br>
+                </ol>
+                <p><strong>Victory:</strong>Who will destroy all of his opponent ship first will be the winner of the game.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="contactUs"><a href="https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=battleshipteam@gmail.com&body=my-text" target="blank">Contact Us</a></div>
+            <div class="issue"><a href="https://github.com/negiDharmendra/battle_ship_game/issues/" target="blank">Issue</a></div>
+            <div class="help"><a href="help.html" target="blank">Help</a></div>
+        </div>
+    </div>
+</body>
+
+</html>
