@@ -2,7 +2,7 @@
 <html>
 
 <head>
-    <title>Battleship</title>
+   
 </head>
 
 <body>
@@ -70,7 +70,6 @@
         <div class="footer">
             <div class="contactUs"><a href="https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=battleshipteam@gmail.com&body=my-text" target="blank">Contact Us</a></div>
             <div class="issue"><a href="https://github.com/negiDharmendra/battle_ship_game/issues/" target="blank">Issue</a></div>
-            <div class="help"><a href="help.html" target="blank">Help</a></div>
         </div>
     </div>
 </body>
